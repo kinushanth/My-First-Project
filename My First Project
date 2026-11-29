@@ -1,0 +1,18 @@
+<html>
+<head>
+<title>Login Page</title>
+</head>
+<body>
+<center>
+<h1>Welcome Back</h1>
+<p>Please login to your account</p>
+<form>
+Email: <input type="email" placeholder="Enter your email"><br><br>
+Password: <input type="password" placeholder="Enter your password"><br><br>
+<input type="submit" value="Login">
+</form>
+<p>Don't have an account? <a href="#">Register Here</a></p>
+<p>Forgot Password? <a href="#">Click Here</a></p>
+</center>
+</body>
+</html>
